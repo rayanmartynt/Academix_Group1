@@ -1,0 +1,19 @@
+# Core GUI
+PyQt6==6.12.1
+PyQt6-Qt6==6.12.0
+python-dotenv==1.0.0
+
+# Database
+SQLAlchemy==2.1.9
+psycopg[binary]==3.3.9
+alembic==1.13.1
+
+# Security
+argon2-cffi==23.1.0
+argon2-cffi-bindings==26.2.0
+bcrypt==4.1.2
+passlib==1.7.4
+
+# PDF generation
+reportlab==4.0.9
+PyPDF2==3.0.1
