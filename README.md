@@ -43,7 +43,7 @@ Academix is a comprehensive Digital Exam & Results Management System designed to
 ### Step 1: Clone the Repository
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/rayanmartynt/Academix_Group1.git
 cd Academix
 ```
 
@@ -266,8 +266,6 @@ alembic downgrade -1
 - Assignment
 - Project
 - Final Examination
-- Practical
-- Quiz
 - **NO Midterm**
 
 ### Result Workflow
